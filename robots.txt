@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gigiyiptw.github.io/pet-matters/sitemap.xml
